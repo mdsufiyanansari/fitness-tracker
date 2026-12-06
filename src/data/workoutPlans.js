@@ -1,0 +1,121 @@
+export const WORKOUT_CATEGORIES = [
+  'Strength Training',
+  'Cardio',
+  'Yoga',
+  'Running',
+  'Cycling',
+  'HIIT',
+  'Stretching',
+  'Home Workout',
+];
+
+export const WORKOUT_PLANS = [
+  {
+    id: 'beginner-full-body',
+    title: 'Beginner Full Body',
+    category: 'Strength Training',
+    difficulty: 'Beginner',
+    duration: 35,
+    estimatedCalories: 240,
+    levelColor: 'emerald',
+    description:
+      'Foundational full-body routine building core stability, posture, and balanced muscular strength without overwhelming volume.',
+    exercises: [
+      { id: 'ex-1', name: 'Bodyweight Squats', sets: 3, reps: 12, weight: 0 },
+      { id: 'ex-2', name: 'Incline Push-Ups', sets: 3, reps: 10, weight: 0 },
+      { id: 'ex-3', name: 'Dumbbell Bent-Over Row', sets: 3, reps: 12, weight: 8 },
+      { id: 'ex-4', name: 'Glute Bridges', sets: 3, reps: 15, weight: 0 },
+      { id: 'ex-5', name: 'Forearm Plank (sec)', sets: 3, reps: 30, weight: 0 },
+    ],
+  },
+  {
+    id: 'weight-loss-workout',
+    title: 'Weight Loss Workout',
+    category: 'HIIT',
+    difficulty: 'Intermediate',
+    duration: 40,
+    estimatedCalories: 390,
+    levelColor: 'orange',
+    description:
+      'High-output metabolic circuit combining compound movements and bursts of cardio to elevate heart rate and energy expenditure.',
+    exercises: [
+      { id: 'ex-6', name: 'Jumping Jacks', sets: 4, reps: 30, weight: 0 },
+      { id: 'ex-7', name: 'Kettlebell Goblet Squats', sets: 4, reps: 15, weight: 12 },
+      { id: 'ex-8', name: 'Mountain Climbers', sets: 4, reps: 24, weight: 0 },
+      { id: 'ex-9', name: 'Alternating Reverse Lunges', sets: 3, reps: 16, weight: 6 },
+      { id: 'ex-10', name: 'Burpees', sets: 3, reps: 12, weight: 0 },
+    ],
+  },
+  {
+    id: 'muscle-building',
+    title: 'Muscle Building',
+    category: 'Strength Training',
+    difficulty: 'Advanced',
+    duration: 55,
+    estimatedCalories: 360,
+    levelColor: 'indigo',
+    description:
+      'Progressive overload hypertrophy split targeting major compound lifts with controlled tempo and structured volume.',
+    exercises: [
+      { id: 'ex-11', name: 'Barbell Bench Press', sets: 4, reps: 8, weight: 50 },
+      { id: 'ex-12', name: 'Barbell Back Squat', sets: 4, reps: 8, weight: 65 },
+      { id: 'ex-13', name: 'Overhead Shoulder Press', sets: 3, reps: 10, weight: 30 },
+      { id: 'ex-14', name: 'Romanian Deadlift', sets: 3, reps: 10, weight: 55 },
+      { id: 'ex-15', name: 'Dumbbell Bicep Curls', sets: 3, reps: 12, weight: 12 },
+    ],
+  },
+  {
+    id: 'home-fitness',
+    title: 'Home Fitness',
+    category: 'Home Workout',
+    difficulty: 'Beginner',
+    duration: 30,
+    estimatedCalories: 220,
+    levelColor: 'teal',
+    description:
+      'Zero-equipment apartment-friendly routine designed for tight spaces while keeping your daily streak alive.',
+    exercises: [
+      { id: 'ex-16', name: 'Standard Push-Ups', sets: 3, reps: 12, weight: 0 },
+      { id: 'ex-17', name: 'Split Squats', sets: 3, reps: 10, weight: 0 },
+      { id: 'ex-18', name: 'Superman Back Extensions', sets: 3, reps: 15, weight: 0 },
+      { id: 'ex-19', name: 'Chair Tricep Dips', sets: 3, reps: 12, weight: 0 },
+      { id: 'ex-20', name: 'Bicycle Crunches', sets: 3, reps: 20, weight: 0 },
+    ],
+  },
+  {
+    id: 'cardio-training',
+    title: 'Cardio Training',
+    category: 'Cardio',
+    difficulty: 'Intermediate',
+    duration: 45,
+    estimatedCalories: 410,
+    levelColor: 'sky',
+    description:
+      'Endurance conditioning session combining steady-state aerobic blocks with tempo intervals for cardiovascular stamina.',
+    exercises: [
+      { id: 'ex-21', name: 'Brisk Warmup Jog (min)', sets: 1, reps: 8, weight: 0 },
+      { id: 'ex-22', name: 'Tempo Run Intervals (min)', sets: 4, reps: 4, weight: 0 },
+      { id: 'ex-23', name: 'High Knees', sets: 4, reps: 30, weight: 0 },
+      { id: 'ex-24', name: 'Jump Rope Skips', sets: 4, reps: 60, weight: 0 },
+      { id: 'ex-25', name: 'Cooldown Walk (min)', sets: 1, reps: 5, weight: 0 },
+    ],
+  },
+  {
+    id: 'yoga-flexibility',
+    title: 'Yoga & Flexibility',
+    category: 'Yoga',
+    difficulty: 'All Levels',
+    duration: 30,
+    estimatedCalories: 130,
+    levelColor: 'purple',
+    description:
+      'Mindful mobility flow targeting spine decompression, hip openers, hamstring lengthening, and steady nasal breathing.',
+    exercises: [
+      { id: 'ex-26', name: 'Sun Salutation (Surya Namaskar)', sets: 4, reps: 1, weight: 0 },
+      { id: 'ex-27', name: 'Warrior II Hold (sec/side)', sets: 2, reps: 45, weight: 0 },
+      { id: 'ex-28', name: 'Downward Facing Dog (sec)', sets: 3, reps: 45, weight: 0 },
+      { id: 'ex-29', name: 'Pigeon Pose Hip Stretch (sec)', sets: 2, reps: 60, weight: 0 },
+      { id: 'ex-30', name: 'Seated Forward Fold (sec)', sets: 2, reps: 60, weight: 0 },
+    ],
+  },
+];
